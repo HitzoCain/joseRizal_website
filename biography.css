@@ -1,0 +1,63 @@
+/* ─── HERO ───────────────────── */
+.bio-hero {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 20px 60px;
+  background:
+    linear-gradient(to bottom, rgba(13,11,8,0.7), rgba(13,11,8,0.95)),
+    url('https://upload.wikimedia.org/wikipedia/commons/5/5f/Jose_rizal_01.jpg') center/cover no-repeat;
+}
+
+/* ─── SECTION ───────────────────── */
+.bio-section {
+  padding: 100px 0;
+}
+
+/* ─── BLOCK ───────────────────── */
+.bio-block {
+  margin-bottom: 100px;
+}
+
+/* ─── IMAGE ───────────────────── */
+.bio-img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  filter: sepia(30%) contrast(1.05);
+  border: 1px solid var(--border-gold);
+  box-shadow: 0 0 40px rgba(201,168,76,0.08);
+  transition: transform 0.6s ease;
+}
+
+/* ✨ HOVER MOVEMENT */
+.bio-block:hover .bio-img {
+  transform: scale(1.05) translateY(-5px);
+}
+
+/* ─── TEXT ───────────────────── */
+.bio-text h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.bio-text p {
+  color: var(--text-light);
+  line-height: 1.8;
+}
+
+/* ─── RESPONSIVE ───────────────────── */
+@media (max-width: 991px) {
+
+  .bio-img {
+    height: 260px;
+  }
+
+  .bio-block {
+    margin-bottom: 60px;
+  }
+
+}

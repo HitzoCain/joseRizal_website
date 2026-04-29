@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Biography — Dr. Jose Rizal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="biography.css">
+
+  <style>
+    .page-header { padding: 80px 0 40px; text-align: center; }
+    .section-title { color: var(--dark); }
+    .full-story { padding-top: 120px; }
+    .full-story .section-title {
+      display: block;
+      margin-top: 0;
+      color: var(--gold-light);
+    }
+    .bio-image-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .back-link { margin: 26px 0 60px; }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- Full story heading -->
+    <section class="full-story mb-5">
+      <h2 class="section-title text-center mb-4">Full Story of José Rizal</h2>
+
+      <!-- Block 1 (image right) -->
+      <div class="row align-items-center g-5 mb-5">
+        <div class="col-lg-5 reveal">
+          <div class="bio-image-wrap">
+            <img src="biography1.png" alt="Young Rizal"/>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal">
+          <div class="bio-text">
+            <p>
+              José Rizal was born on June 19, 1861, in the peaceful town of Calamba, Laguna, into a well-respected and educated family. From a young age, he showed extraordinary intelligence and creativity. His mother, Doña Teodora, played a major role in his early education by teaching him how to read, write, and think critically. As a child, Rizal enjoyed nature, wrote poems, and developed a deep love for his country. However, his early life was not without hardship. The unjust imprisonment of his mother and the execution of GomBurZa left a lasting impact on him and awakened his awareness of the injustices under Spanish rule.
+            </p>
+          </div>
+        </div>
+        
+      </div>
+
+      <!-- Block 2 (image left) -->
+      <div class="row align-items-center g-5 mb-5">
+        <div class="col-lg-5 reveal">
+          <div class="bio-image-wrap">
+            <img src="biography2.png" alt="Rizal studies"/>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal">
+          <div class="bio-text">
+            <p>
+              Rizal pursued his studies in Biñan and later in Manila, where he excelled academically. He enrolled at the Ateneo Municipal de Manila and became one of its top students. He later studied medicine at the University of Santo Tomas but became dissatisfied due to discrimination against Filipinos. Determined to continue his education, Rizal secretly left the Philippines in 1882 to study in Europe. In Spain, he studied medicine and philosophy at the Universidad Central de Madrid while also participating in reform movements alongside fellow Filipinos.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Block 3 (image right) -->
+      <div class="row align-items-center g-5 mb-5">
+        <div class="col-lg-5 reveal">
+          <div class="bio-image-wrap">
+            <img src="biography3.png" alt="Noli Me Tangere era"/>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal">
+          <div class="bio-text">
+            <p>
+              During his time abroad, Rizal traveled to several countries including France and Germany, where he further developed his skills and broadened his understanding of different cultures and political systems. It was during this period that he wrote <em>Noli Me Tangere</em>, which exposed the abuses of Spanish authorities and friars. He later wrote <em>El Filibusterismo</em>, which carried a darker tone, reflecting his growing frustration with the lack of reforms.
+            </p>
+            <p>
+              Rizal returned to the Philippines in 1887, but his presence alarmed Spanish authorities due to the influence of his writings. He was placed under surveillance and eventually forced to leave again. After traveling to several countries including Japan, the United States, and England, Rizal returned once more to the Philippines in 1892. Shortly after his return, he was arrested and exiled to Dapitan in Mindanao.
+            </p>
+          </div>
+        </div>
+        
+      </div>
+
+      <!-- Block 4 (image left) -->
+      <div class="row align-items-center g-5 mb-5">
+        <div class="col-lg-5 reveal">
+          <div class="bio-image-wrap">
+            <img src="Gemini_Generated_Image_blk5xmblk5xmblk5.png" alt="Dapitan"/>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal">
+          <div class="bio-text">
+            <p>
+              During his exile in Dapitan, Rizal lived a productive life. He practiced medicine, built a school for young boys, introduced modern farming techniques, and constructed a water system for the community. He also engaged in scientific studies and continued writing. Despite being far from the center of political activity, Rizal remained committed to helping his fellow Filipinos improve their lives through education and hard work.
+            </p>
+            <p>
+              In 1896, the Philippine Revolution broke out. Although Rizal was not directly involved in the armed uprising, he was arrested by the Spanish authorities and accused of rebellion. He was brought back to Manila, tried in a military court, and found guilty. On December 30, 1896, he was executed by firing squad at Bagumbayan. Before his death, he wrote his famous farewell poem, "Mi Último Adiós," expressing his love for his country and his willingness to sacrifice his life for its freedom.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <div class="text-center back-link">
+      <a href="index.html" class="btn-gold">Back to Home</a>
+    </div>
+
+  </main>
+
+</body>
+<script>
+  // reveal animation
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealEls.forEach(el => observer.observe(el));
+</script>
+</html>
+
+
+</html>
